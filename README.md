@@ -69,6 +69,11 @@ java -cp target/classes com.mycompany.cajero.Cajero
 
 ## Ejercicios resueltos
 
+<img src="docs/assets/features.svg" alt="Cajero, registro académico, tienda, agenda y notas con curva" width="100%"/>
+
+<details>
+<summary><b>Ver los 25 ejercicios</b></summary>
+
 ### Caso 1 – Cajero Automático
 1. **Transferencias:** `transferir(destino, monto)` valida el saldo y registra el movimiento en ambas cuentas.
 2. **Historial:** `ArrayList<String>` con las últimas 5 transacciones (opción *Consultar Movimientos*).
@@ -113,6 +118,8 @@ Cuentas de prueba:
 25. **Estadísticas:** nueva media, desviación estándar y cuántos pasaron de reprobado a aprobado.
 
 > La curva se aplica solo si el promedio del curso es menor a 6.
+
+</details>
 
 ## Autor
 
