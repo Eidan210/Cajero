@@ -1,4 +1,30 @@
-# Cajero – Práctica Java (25 ejercicios de expansión)
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Cajero" width="100%"/>
+</a>
+
+<br/>
+
+![Java](https://img.shields.io/badge/Java-JDK_26-C2410C?style=for-the-badge&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-build-C2410C?style=for-the-badge&logo=apachemaven&logoColor=white)
+![NetBeans](https://img.shields.io/badge/NetBeans-IDE-C2410C?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
+![Interfaz](https://img.shields.io/badge/Interfaz-consola-C2410C?style=for-the-badge&logo=windowsterminal&logoColor=white)
+
+**Programa de consola en Java con 5 casos prácticos.**<br/>
+Cajero, registro académico, tienda, agenda y notas con curva.
+
+[Requisitos](#requisitos) ·
+[Cómo ejecutarlo](#cómo-ejecutarlo) ·
+[Estructura](#estructura) ·
+[Ejercicios resueltos](#ejercicios-resueltos) ·
+[Autor](#autor)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Programa de consola en Java que reúne **5 casos prácticos** en un solo menú. Cada caso tiene su propio paquete y sus 5 ejercicios de expansión de la guía *"Continuación Práctica Java"*.
 
